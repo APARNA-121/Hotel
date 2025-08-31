@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hotel Booking</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- Navbar -->
+  <header class="bg-white shadow-md fixed w-full top-0 left-0 z-50">
+    <div class="container bg-[url(/img/pexels-pixabay-258154.jpg)] ... mx-auto flex items-center justify-between p-4">
+      <h1 class="text-2xl font-bold text-blue-600">HotelLux</h1>
+      <nav class="hidden md:flex space-x-6">
+        <a href="#home" class="hover:text-blue-600">Home</a>
+        <a href="#rooms" class="hover:text-blue-600">Rooms</a>
+        <a href="#facilities" class="hover:text-blue-600">Facilities</a>
+        <a href="#about" class="hover:text-blue-600">About</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </nav>
+      <button class="bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700">Book Now</button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative h-screen flex items-center justify-center bg-cover bg-center" style="background-image: url('pexels-pixabay-258154.jpg');">
+    <div class="absolute inset-0  bg-opacity-50"></div>
+    <div class="relative z-10 text-center text-white">
+      <h2 class="text-4xl md:text-6xl font-bold mb-6">Find Your Perfect Stay</h2>
+      <p class="mb-8">Luxury & Comfort Await You</p>
+      
+      <!-- Booking Search Bar -->
+      <div class="bg-black p-4 rounded-lg shadow-md flex flex-col md:flex-row gap-4 items-center">
+        <input type="date" class="p-2 border rounded w-full md:w-auto">
+        <input type="date" class="p-2 border rounded w-full md:w-auto">
+        <select class="p-2 border rounded w-full md:w-auto">
+          <option class="text-black">1 Guest</option>
+          <option class="text-black">2 Guests</option>
+          <option class="text-black">3 Guests</option>
+          <option class="text-black">4+ Guests</option>
+        </select>
+        <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rooms Section -->
+  <section id="rooms" class="py-16 container mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-10">Our Rooms</h3>
+    <div class="grid gap-8 md:grid-cols-3">
+      
+      <!-- Room Card -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+        <img src="https://www.shutterstock.com/image-photo/hotel-room-interior-modern-seaside-600nw-1387008533.jpg" alt="Room" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold mb-2">Deluxe Room</h4>
+          <p class="text-gray-600 mb-2">From 3500rs/night</p>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Book Now</button>
+        </div>
+      </div>
+
+      <!-- Room Card -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+        <img src="https://www.venetianlasvegas.com/adobe/dynamicmedia/deliver/dm-aid--d161a1a7-0f53-4e2b-a89d-a4956148dc64/king-bed-1-1920x1080.jpg?quality=64&preferwebp=true" alt="Room" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold mb-2">Luxury Suite</h4>
+          <p class="text-gray-600 mb-2">From 5000rs/night</p>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Book Now</button>
+        </div>
+      </div>
+
+      <!-- Room Card -->
+      <div class="bg-white shadow-lg rounded-lg overflow-hidden hover:shadow-xl transition">
+        <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?auto=format&fit=crop&w=800&q=80" alt="Room" class="w-full h-56 object-cover">
+        <div class="p-4">
+          <h4 class="text-xl font-semibold mb-2">Family Room</h4>
+          <p class="text-gray-600 mb-2">From 3000rs/night</p>
+          <button class="bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700">Book Now</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Facilities Section -->
+  <section id="facilities" class="py-16 bg-gray-100">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">Our Facilities</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <span class="flex justify-center text-blue-600 text-4xl "><img class=" w-30 h-30 " src="./wifi-logo-3d-concept-EN64R6.jpg" alt=""></span>
+          <h4 class="text-xl font-semibold mt-4">Free Wi-Fi</h4>
+        </div>
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <span class="flex justify-center text-blue-600 text-4xl"><img class=" w-30 h-30 " src="./leisure-summer-vacation-cartoon_33099-1692.avif" alt=""></span>
+          <h4 class="text-xl font-semibold mt-4">Swimming Pool</h4>
+        </div>
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <span class="flex justify-center text-blue-600 text-4xl"><img class=" w-30 h-30 " src="./restaurant-icon-logo-vector-design-template_827767-5061.jpg" alt=""></span>
+          <h4 class="text-xl font-semibold mt-4">Restaurant</h4>
+        </div>
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <span class=" flex justify-center text-4xl"><img class=" w-30 h-30 " src="https://img.freepik.com/free-vector/24-hrs-7-days-always-open-service-availability-poster_1017-52820.jpg?semt=ais_hybrid&w=740&q=80" alt=""></span>
+          <h4 class="text-xl font-semibold mt-4">24/7 Service</h4>
+        </div>
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <span class="flex justify-center text-4xl"><img class=" w-30 h-30 " src="https://img.freepik.com/premium-vector/parking-car-logo-template-design_20029-1035.jpg?semt=ais_hybrid&w=740&q=80" alt=""></span>
+          <h4 class="text-xl font-semibold mt-4">Free Parking</h4>
+        </div>
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <span class="flex justify-center text-4xl"><img class=" w-30 h-30 " src="https://img.freepik.com/premium-vector/vector-design-wellness-spa-icon-style_822882-347229.jpg" alt=""></span>
+          <h4 class="text-xl font-semibold mt-4">Spa & Wellness</h4>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-16 container mx-auto px-6 flex flex-col md:flex-row items-center gap-8">
+    <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511?auto=format&fit=crop&w=800&q=80" alt="Hotel" class="rounded-lg shadow-md md:w-1/2">
+    <div class="md:w-1/2">
+      <h3 class="text-3xl font-bold mb-4">About Our Hotel</h3>
+      <p class="text-gray-600 mb-4">
+        Welcome to HotelLux, where luxury meets comfort. Located in the heart of the city, our hotel offers modern amenities, spacious rooms, and top-class facilities to make your stay memorable.
+      </p>
+      <button class="bg-blue-600 text-white px-6 py-2 rounded-lg hover:bg-blue-700">Learn More</button>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="py-16 bg-gray-100">
+    <div class="container mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-10">What Our Guests Say</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        
+        <!-- Testimonial Card -->
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <p class="text-gray-600 mb-4">“Amazing experience! The rooms were clean and the staff was very friendly.”</p>
+          <h4 class="font-semibold">- Sarah K.</h4>
+        </div>
+
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <p class="text-gray-600 mb-4">“The food was excellent and the location was perfect. Highly recommend.”</p>
+          <h4 class="font-semibold">- John D.</h4>
+        </div>
+
+        <div class="bg-white shadow-md p-6 rounded-lg">
+          <p class="text-gray-600 mb-4">“The spa was wonderful! Perfect place for a relaxing weekend getaway.”</p>
+          <h4 class="font-semibold">- Priya S.</h4>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="bg-blue-600 text-white py-8">
+    <div class="container mx-auto px-6 grid md:grid-cols-3 gap-8 text-center md:text-left">
+      <div>
+        <h4 class="text-xl font-bold mb-4">HotelLux</h4>
+        <p>Luxury & Comfort Await You</p>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold mb-4">Quick Links</h4>
+        <ul class="space-y-2">
+          <li><a href="#rooms" class="hover:underline">Rooms</a></li>
+          <li><a href="#facilities" class="hover:underline">Facilities</a></li>
+          <li><a href="#about" class="hover:underline">About</a></li>
+          <li><a href="#contact" class="hover:underline">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="text-xl font-bold mb-4">Contact</h4>
+        <p>📍 Cochin, Kerala</p>
+        <p>📞 +91 1234255678</p>
+        <p>✉ info@hotellux.com</p>
+      </div>
+    </div>
+    <div class="text-center mt-6 text-sm">© 2025 HotelLux. All Rights Reserved.</div>
+  </footer>
+
+</body>
+</html>
